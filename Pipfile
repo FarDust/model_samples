@@ -5,9 +5,11 @@ name = "pypi"
 
 [packages]
 pandas = "*"
-pillow = "*"
+pillow = ">=9.3.0,<11"
+python-dateutil = "<3"
 scipy = "*"
-tensorflow = "*"
+setuptools = "<82"
+tensorflow = ">=2.9.3,<2.16"
 
 [dev-packages]
 
